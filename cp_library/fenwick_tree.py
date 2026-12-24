@@ -15,5 +15,5 @@ class FenwickTree:
             r &= r - 1
         return result
 
-    def sum(self, l: int, r: int) -> int:
-        return self.prefix_sum(r) - self.prefix_sum(l)
+    def sum(self, left: int, right: int) -> int:
+        return self.prefix_sum(right) - self.prefix_sum(left)
